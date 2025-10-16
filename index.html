@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bookmark</title>
+    <link
+      rel="shortcut icon"
+      href="./images/bookmark-with-star-glyph-color-icon-vector-28806406.webp"
+      type="image/x-icon"
+    />
+    <!-- ^FONT_LINKS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=Pacifico&family=Righteous&display=swap"
+      rel="stylesheet"
+    />
+    <!-- ^STYLE_LINKS -->
+    <link rel="stylesheet" href="./CSS/all.min.css" />
+    <link rel="stylesheet" href="./CSS/bootstrap.min.css" />
+    <link rel="stylesheet" href="./CSS/style.css" />
+    <link rel="stylesheet" href="./CSS/media.css" />
+  </head>
+  <body class="position-relative">
+    <header >
+      <section>
+        <div class="container">
+          <h1 class="text-center fs-1 mt-5">Bookmarker</h1>
+
+          <!-- ^ inputes -->
+          <form class="position-relative mt-5">
+            <div class="text-center">
+       
+              <h2> <i class="fa-solid fa-bookmark fs-5"></i>Bookmark your favorite sites<i class="fa-solid fa-bookmark fs-5"></i></h2>
+              
+            </div>
+
+            <div>
+              <span><i class="fa-solid fa-book-bookmark"></i> Site Name</span>
+              <input
+                type="text"
+                id="bookmarkName"
+                placeholder="Bookmark Name"
+                
+                class="w-100  rounded-3 p-1 form-control"
+              />
+            </div>
+
+            <div class="mt-5">
+              <span><i class="fa-solid fa-link"></i> Site URL</span>
+              <input
+                type="text"
+                id="websiteURL"
+                placeholder="Website URL"
+               
+                class="w-100  rounded-3 p-1 form-control"
+              />
+            </div>
+            <button
+              type="button"
+              class="mt-2 rounded-3 text-white"
+              onclick="addWebsite()"
+            >
+              Submit
+            </button>
+          </form>
+        </div>
+      </section>
+      <section>
+        <div class="container">
+          <div
+            class="bg-white fw-bold d-flex justify-content-around align-items-center mt-4"
+            id="table"
+          >
+            <table class="table  text-center ">
+              <thead >
+                <tr>
+                  <td>Index</td>
+                  <td>Website Name</td>
+                  <td>visit</td>
+                  <td>Delete</td>
+                </tr>
+              </thead>
+              <tbody class="d-none" >
+                <tr>
+                  <td>1</td>
+                  <td>Google</td>
+                  <td>
+                    <button class="rounded-3 text-white p-2 btn1">
+                      <i class="fa-solid fa-eye"></i
+                      ><a href="" class="text-white" target="_blank">Visit</a>
+                    </button>
+                  </td>
+                  <td>
+                    <button onclick="deleteInfo()" class="rounded-3  text-white p-2 btn2">
+                      <i class="fa-solid fa-trash-can"></i>Delete
+                    </button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+<div class="layer d-none bg-dark  bg-opacity-25 vh-100 position-absolute top-0 start-50 translate-middle-x w-100 h-100 d-flex justify-content-center align-items-center">
+  <div class="caption bg-white shadow-lg p-5 rounded-4 position-relative">
+    <i class="fa-solid fa-circle text-danger"></i>
+    <i class="fa-solid fa-circle text-warning"></i>
+    <i class="fa-solid fa-circle text-success"></i>
+    <i class="fa-solid fa-xmark position-absolute top-0 end-0 m-2 closebtn" ></i>
+
+    <p class="fw-bold fs-5 mt-3">
+      Site Name or Url is not valid, Please follow the rules below :
+    </p>
+    <p>
+      <i class="fa-solid fa-arrow-alt-circle-right text-danger"></i>
+      Site name must contain at least 3 characters
+    </p>
+    <p>
+      <i class="fa-solid fa-arrow-alt-circle-right text-danger"></i>
+      Site URL must be a valid one
+    </p>
+  </div>
+</div>
+     
+    </header>
+
+    <script src="./JS/bootstrap.bundle.min.js"></script>
+    <script src="./JS/index.js"></script>
+  </body>
+</html>

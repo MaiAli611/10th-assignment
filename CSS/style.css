@@ -1,0 +1,87 @@
+/* & Global-styles */
+:root {
+  --h1_font: "Pacifico", cursive;
+  --h2_font: "Righteous", sans-serif;
+   --span_font: "PT Sans Caption", sans-serif;
+}
+
+span{
+  display: block;
+  font-family: var(--span_font);
+}
+a{
+  text-decoration: none;
+}
+h1{
+    font-family: var(--h1_font);
+   position: relative;
+z-index: 1;
+}
+h1::after{
+    content: "";
+ background-color: #fec260;
+ position: absolute;
+ top: 90%;
+ left: 50%;
+ width: 20%;
+ height: 50%;
+ transform: translate(-50%,-50%);
+z-index: -1;
+transition: height 500ms;
+}
+
+h1:hover::after{
+ height: 70%;   
+}
+
+h2{
+  font-family: var(--h2_font);
+  background: linear-gradient( green,rgb(178, 172, 73));
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+/* &section-part */
+body{
+    background-color: #F7ECDE;
+}
+
+/* &inputes */
+
+form{
+  border: dotted black 3px;
+  border-left: none;
+    border-right: none;
+    padding: 48px;
+}
+button{
+  border: none;
+}
+
+form button{
+width: 150px;
+position: absolute;
+top: 90%;
+left: 50%;
+padding: 5px;
+transform: translate(-50%,-50%);
+background-color: #d1512d;
+
+}
+form button:hover{
+  background-color: #BB4120;
+}
+ tbody .btn1 {
+  background-color: greenyellow;
+}
+ tbody .btn1:hover  {
+  background-color: #9EB23B;
+}
+
+ tbody .btn2 {
+  background-color: red;
+}
+ tbody .btn2:hover {
+  background-color: #D30820;
+}
